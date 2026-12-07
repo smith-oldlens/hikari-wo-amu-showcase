@@ -50,12 +50,25 @@ Who it's for: people who record their days on a phone, and photographers who wan
 
 ## Demo
 
-(Video 1: from choosing clips to a finished piece, about 30 seconds)
-(Video 2: an exported piece, 15 to 30 seconds)
-(Image 1: the home screen)
-(Image 2: the preview screen)
-(Image 3: the develop screen with color wheels)
-(Image 4: before and after "Another take")
+The home screen, with a recent piece
+
+![Home](images/05-home.png)
+
+Confirming the chosen clips
+
+![Choosing clips](images/01-choose-clips.png)
+
+The preview screen
+
+![Preview](images/02-preview.png)
+
+After tapping "Another take"
+
+![Another take](images/03-another-take.png)
+
+The develop screen (highlight color wheel)
+
+![Develop](images/04-develop-color-wheels.png)
 
 ## Plans with Grok (planned, not built yet)
 
